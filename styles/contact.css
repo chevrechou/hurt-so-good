@@ -1,0 +1,132 @@
+.contact-section {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+  background: #0d0d0d;
+  color: white;
+  overflow: hidden;
+}
+
+/* Left side: video */
+.video-side {
+  position: relative;
+  width: 65%;
+  overflow: hidden;
+}
+
+.contact-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.video-caption {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  z-index: 2;
+  color: white;
+  top: 35px;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
+}
+
+.video-caption h2 {
+  font-size: 2.75rem;
+  font-weight: 900;
+  margin-bottom: 0.25rem;
+}
+
+.video-caption p {
+  font-size: 1.6rem;
+  color: #ccc;
+  font-weight: 500;;
+}
+
+/* Right side: form */
+.form-side {
+  width: 35%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: #0d0d0d;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.glass-card label {
+  display: block;
+  font-size: 0.875rem;
+  margin-bottom: 0.25rem;
+}
+
+.glass-card input,
+.glass-card textarea {
+  width: 100%;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  color: white;
+  font-size: 1rem;
+}
+
+.glass-card button {
+  background-color: crimson;
+  color: white;
+  padding: 0.75rem;
+  width: 100%;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.glass-card button:hover {
+  background-color: #e6005c;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .contact-section {
+    flex-direction: column;
+  }
+
+  .video-side,
+  .form-side {
+    width: 100%;
+  }
+
+  .video-caption {
+    bottom: 1rem;
+    left: 1rem;
+  }
+
+  .glass-card {
+    margin-top: 2rem;
+  }
+}

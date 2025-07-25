@@ -1,0 +1,143 @@
+:root {
+  --bg: #0d0d0d;
+  --fg: #ffffff;
+  --accent: crimson;
+  --pad: 1rem;
+}
+
+/* Sticky site header */
+.site-header {
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: var(--bg);
+  padding-top: 0.25rem;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Header inner layout */
+.header-inner {
+  display: flex;
+  align-items: flex-start;
+  /* aligns logo to top */
+  justify-content: space-between;
+  min-height: 56px;
+  position: relative;
+  padding: 0.5rem var(--pad);
+}
+
+/* Logo */
+.logo {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--fg);
+  margin-top: 0.2rem;
+  padding: 0.25rem 0.5rem;
+  line-height: 1;
+  display: inline-block;
+  position: relative;
+  z-index: 10;
+  text-decoration: none;
+}
+
+/* Burger menu button */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  z-index: 100;
+}
+
+.burger .bar {
+  width: 24px;
+  height: 2px;
+  background-color: var(--fg);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Animate burger into X */
+.burger.open .bar:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.burger.open .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.open .bar:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Main nav styles */
+.main-nav {
+  display: flex;
+  gap: 1rem;
+  font-weight: 500;
+}
+
+.main-nav a {
+  color: var(--fg);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+  color: var(--accent);
+}
+
+.logo-img {
+  height: 40px;
+  width: auto;
+  margin-top: 4px;
+  transition: transform 0.3s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.05);
+}
+
+/* Mobile navigation */
+@media (max-width: 768px) {
+  .burger {
+    display: flex;
+  }
+
+  .main-nav {
+    position: absolute;
+    top: 56px;
+    left: 0;
+    right: 0;
+    background-color: #111;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem var(--pad);
+    border-top: 1px solid #222;
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+    transition: all 0.3s ease;
+  }
+
+  .main-nav.open {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .main-nav a {
+    padding: 0.5rem 0;
+    width: 100%;
+  }
+
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+}

@@ -1,0 +1,99 @@
+.studio-slider-section {
+  margin-top: 3rem;
+  padding: 2rem 1rem; /* Added padding */
+  position: relative;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.studio-slider-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.slider-wrapper {
+  position: relative;
+  max-width: 100%;
+  padding: 0 2rem; /* Side padding to center slides */
+}
+
+.studio-slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  gap: 1rem;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  justify-content: flex-start;
+}
+
+.studio-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.studio-slide {
+  flex: 0 0 90%;
+  scroll-snap-align: center;
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin: 0 auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.studio-slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+/* Arrows */
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  font-size: 1.5rem;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 0.75;
+  border-radius: 4px;
+  transition: opacity 0.2s ease;
+}
+
+.slider-arrow:hover {
+  opacity: 1;
+}
+
+.slider-arrow.left {
+  left: 1rem;
+}
+
+.slider-arrow.right {
+  right: 1rem;
+}
+
+@media (max-width: 768px) {
+  .studio-slider-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .slider-wrapper {
+    padding: 0 1rem;
+  }
+
+  .studio-slide {
+    flex: 0 0 95%;
+  }
+
+  .slider-arrow {
+    font-size: 1.2rem;
+    padding: 0.4rem 0.6rem;
+  }
+}
