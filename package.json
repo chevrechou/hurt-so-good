@@ -23,5 +23,8 @@
     "@eslint/eslintrc": "^3",
     "eslint": "^9",
     "eslint-config-next": "15.4.4"
+  },
+  "resolutions": {
+    "string.prototype.trimstart": "1.0.5"
   }
 }
