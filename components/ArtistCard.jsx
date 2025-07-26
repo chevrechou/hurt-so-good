@@ -1,26 +1,68 @@
+'use client';
+
+import { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { FaInstagram } from 'react-icons/fa';
-import { useEffect, useState } from 'react';
 
 export default function ArtistCard({ artist }) {
-  const [index, setIndex] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setIndex((prev) => (prev + 1) % artist.carousel.length);
-    }, 3000);
-    return () => clearInterval(interval);
-  }, [artist.carousel.length]);
+  const [open, setOpen] = useState(false);
 
   return (
-    <div className="artist-card">
-      <img src={artist.carousel[index]} alt={`${artist.name} tattoo example`} />
-      <div className="artist-info">
-        <h2>{artist.name}</h2>
-        <p>{artist.style}</p>
-        <a href={artist.ig} target="_blank" rel="noreferrer" className="ig-link">
-          <FaInstagram /> Instagram
-        </a>
+    <div className={`accordion-item ${open ? 'open' : ''}`}>
+      <div className="accordion-summary" onClick={() => setOpen(!open)}>
+        <img className="artist-thumb" src={artist.img} alt={artist.name} />
+
+        <div className="artist-details">
+          <div className="artist-info-container">
+            <div className="artist-info-left">
+              <h2 className="artist-name">{artist.name}</h2>
+              <div className="artist-role">{artist.role}</div>
+              <div className="artist-style">
+                <strong>Style:</strong> {artist.style}
+              </div>
+              <a
+                className="ig-link"
+                href={artist.ig}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaInstagram /> Instagram
+              </a>
+            </div>
+
+            <div className="artist-info-right">
+              <p className="artist-description">
+                {artist.bio || 'No description available.'}
+              </p>
+            </div>
+          </div>
+
+          <button className="see-work">See Work</button>
+        </div>
       </div>
+
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            className="accordion-content"
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: 'auto', opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.5, ease: 'easeInOut' }}
+          >
+            <div className="carousel">
+              {artist.carousel.map((img, i) => (
+                <img
+                  key={i}
+                  src={img}
+                  alt={`Tattoo ${i + 1}`}
+                  className="carousel-image"
+                />
+              ))}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }
