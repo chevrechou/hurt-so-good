@@ -2,18 +2,17 @@
 import '../../styles/about.css';
 import Head from 'next/head';
 import { motion } from 'framer-motion';
+import SeoHead from '../../components/SeoHead';
 
 export default function About() {
 	return (
 		<>
-			<Head>
-				<title>About | Hurts So Good Tattoo Studio | Denton, TX</title>
-				<meta
-					name="description"
-					content="Learn more about Hurts So Good Tattoo Studio in Denton, TX. Discover our artists, styles, and what makes us one of the top-rated shops in town." />
-				<meta name="robots" content="index, follow" />
-				<meta name="viewport" content="width=device-width, initial-scale=1" />
-			</Head>
+			<SeoHead
+				title="About Our Artists – Hurts So Good Tattoo Studio"
+				description="Meet our team of talented tattoo artists and learn about their unique styles and inspirations."
+				url="https://yourdomain.com/about"
+			/>
+
 
 			<section className="about-section">
 				<motion.div
@@ -50,7 +49,7 @@ export default function About() {
 					transition={{ duration: 1 }}
 					viewport={{ once: true }}
 				>
-					<video src="/tattoo-3.mp4" autoPlay muted loop playsInline />
+					<video src="/tattoo-3.mp4" autoPlay muted loop playsInline preload="none" />
 				</motion.div>
 
 				<motion.div
