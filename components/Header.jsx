@@ -1,11 +1,12 @@
 'use client';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import '../styles/header.css';
+import { FaInstagram } from 'react-icons/fa';
 
 export default function Header() {
 	const [menuOpen, setMenuOpen] = useState(false);
-
 	const [scrolled, setScrolled] = useState(false);
 
 	useEffect(() => {
@@ -16,15 +17,25 @@ export default function Header() {
 		return () => window.removeEventListener('scroll', onScroll);
 	}, []);
 
-
 	const handleNavClick = () => {
-		setMenuOpen(false); // auto-close on link click
+		setMenuOpen(false);
 	};
 
 	return (
 		<header className={`site-header ${scrolled ? 'scrolled' : ''}`}>
 			<div className="container header-inner">
-				<Link href="/" className="logo">Tattoo Studio</Link>
+				<Link href="/" className="logo">
+					<div className="logo-text">
+						<div>Hurts So Good</div>
+						<Image
+							src="/logo.jpg"
+							alt="Hurts So Good Tattoo Studio Logo"
+							width={40}
+							height={40}
+							className="logo-image"
+						/>
+					</div>
+				</Link>
 
 				{/* Hamburger */}
 				<button
@@ -39,10 +50,15 @@ export default function Header() {
 
 				{/* Nav */}
 				<nav className={`main-nav ${menuOpen ? 'open' : ''}`}>
-					<Link href="/" onClick={handleNavClick}>Home</Link>
 					<Link href="/about" onClick={handleNavClick}>About</Link>
 					<Link href="/artists" onClick={handleNavClick}>Artists</Link>
-					<Link href="/contact" onClick={handleNavClick}>Contact</Link>
+					<Link href="/booking" onClick={handleNavClick}>Booking</Link>
+					<Link href="https://www.instagram.com/hurtssogoodtattoostudio/"
+						className='social-link'
+						target="_blank"
+						rel="noreferrer" >
+						<FaInstagram />
+					</Link>
 				</nav>
 			</div>
 		</header>

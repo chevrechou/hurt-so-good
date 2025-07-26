@@ -1,5 +1,7 @@
+'use client';
 import '../../styles/about.css';
 import Head from 'next/head';
+import { motion } from 'framer-motion';
 
 export default function About() {
 	return (
@@ -13,30 +15,51 @@ export default function About() {
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
 			</Head>
 
-			{/* Main About Section */}
 			<section className="about-section">
-				<div className='about-header'>
+				<motion.div
+					className="about-header"
+					initial={{ opacity: 0, y: -40 }}
+					animate={{ opacity: 1, y: 0 }}
+					transition={{ duration: 0.8 }}
+				>
 					<h1>About Us</h1>
-				</div>
-				{/* Text Section */}
-				<div className="about-text">
+				</motion.div>
+
+				<motion.div
+					className="about-text"
+					initial={{ opacity: 0, x: -50 }}
+					whileInView={{ opacity: 1, x: 0 }}
+					transition={{ duration: 0.8 }}
+					viewport={{ once: true }}
+				>
 					<p>
 						We’re more than a tattoo shop — we’re a creative home for body art. At Hurts So Good Tattoo Studio,
-						we’re proud to be one of the highest-rated shops in Denton, known for our
+						we’re proud to be one of the highest-rated shops in Denton, Texas known for our
 						welcoming atmosphere, talented artists, and commitment to giving every client a
 						great experience. Whether you’re coming in for your first tattoo or your 15th,
 						we strive to make you feel comfortable, heard, and inspired. From bold custom pieces
 						to clean, professional piercings, our team delivers precision with personality — and customer service
 						that goes the extra mile.
 					</p>
-				</div>
+				</motion.div>
 
-				<div className="about-video">
+				<motion.div
+					className="about-video"
+					initial={{ opacity: 0 }}
+					whileInView={{ opacity: 1 }}
+					transition={{ duration: 1 }}
+					viewport={{ once: true }}
+				>
 					<video src="/tattoo-3.mp4" autoPlay muted loop playsInline />
-					<p>Your browser does not support the video tag. Watch tattoo artists in action at Hurts So Good Tattoo Studio.</p>
-				</div>
-				{/* Text Section */}
-				<div className="about-text">
+				</motion.div>
+
+				<motion.div
+					className="about-text"
+					initial={{ opacity: 0, x: 50 }}
+					whileInView={{ opacity: 1, x: 0 }}
+					transition={{ duration: 0.8 }}
+					viewport={{ once: true }}
+				>
 					<p>
 						Our artists don’t just stay local — we regularly attend national tattoo
 						conventions, staying inspired and bringing fresh styles back to the shop.
@@ -45,9 +68,15 @@ export default function About() {
 						Japanese, and geometric. Whatever your vision, we’ll collaborate with you to create something
 						truly personal. At Hurts So Good, we believe tattoos should be more than just ink — they should be unforgettable.
 					</p>
-				</div>
-				{/* Map Section */}
-				<div className="about-map">
+				</motion.div>
+
+				<motion.div
+					className="about-map"
+					initial={{ opacity: 0, y: 30 }}
+					whileInView={{ opacity: 1, y: 0 }}
+					transition={{ duration: 0.8 }}
+					viewport={{ once: true }}
+				>
 					<iframe
 						title="Hurts So Good Tattoo Studio Map"
 						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3349.748790377379!2d-97.13202732425027!3d33.215319673509566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864dca5aa0198993%3A0x42bbfe56fb7fa7b!2sHurts%20So%20Good%20Tattoo%20Studio!5e0!3m2!1sen!2sus!4v1721840000000"
@@ -65,7 +94,7 @@ export default function About() {
 					>
 						📍 View on Google Maps
 					</a>
-				</div>
+				</motion.div>
 			</section>
 		</>
 	);
