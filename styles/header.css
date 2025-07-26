@@ -25,7 +25,7 @@
   min-height: 56px;
   position: relative;
   padding: 0.5rem var(--pad);
-  font-size:1.3rem;
+  font-size: 1.3rem;
 }
 
 /* Logo */
@@ -86,9 +86,12 @@
 .main-nav a {
   color: var(--fg);
   text-decoration: none;
-  transition: color 0.2s ease;
+  transition: color 0.3s ease, transform 0.3s ease;
+  border: 1px solid transparent;
+  will-change: transform;
 }
-.social-link{
+
+.social-link {
   color: var(--fg);
   font-size: 1.5rem;
   display: flex;
@@ -99,6 +102,7 @@
 
 .main-nav a:hover {
   color: var(--accent);
+  transform: translateY(-2px);
 }
 
 .logo-text {
@@ -151,7 +155,8 @@
     flex-direction: row;
     align-items: center;
   }
-  .social-link{
+
+  .social-link {
     display: none;
   }
 }

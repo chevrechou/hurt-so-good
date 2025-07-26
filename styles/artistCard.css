@@ -1,0 +1,108 @@
+.artists-section {
+  padding: 2rem 1rem;
+  background-color: #0d0d0d;
+  color: white;
+  min-height: 100vh;
+}
+
+.artists-title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  animation: fadeIn 1s ease-out;
+}
+
+.artist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.artist-card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.artist-card:hover {
+  transform: scale(1.03);
+}
+
+.artist-card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.artist-info {
+  padding: 1rem;
+}
+
+.artist-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.artist-info p {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.ig-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #ff2d55;
+  margin-top: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ig-link:hover {
+  text-decoration: underline;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Mobile-friendly tweaks */
+@media (max-width: 480px) {
+  .artists-title {
+    font-size: 1.5rem;
+  }
+
+  .artist-info h3 {
+    font-size: 1rem;
+  }
+
+  .artist-info p {
+    font-size: 0.85rem;
+  }
+
+  .ig-link {
+    font-size: 0.9rem;
+  }
+}
