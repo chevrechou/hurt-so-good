@@ -11,7 +11,7 @@ export default function SeoHead({ title, description, url }) {
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
-      <meta property="og:image" content="/logo.jpg" />
+      <meta property="og:image" content="/og-logo.png" />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <meta name="author" content="Hurts So Good Tattoo Studio" />
     </Head>

@@ -84,12 +84,15 @@
     flex-direction: column;
   }
 
-  .about-text,
-  .about-video {
+  .about-text {
     width: 100%;
     padding: 1rem 0.8rem;
     font-size: 1rem;
 
+  }
+  .about-video{
+    width: 100%;
+    font-size: 1rem;
   }
 
   .about-video {

@@ -50,6 +50,7 @@ export default function Header() {
 
 				{/* Nav */}
 				<nav className={`main-nav ${menuOpen ? 'open' : ''}`}>
+					<Link href="/" onClick={handleNavClick}>Home</Link>
 					<Link href="/about" onClick={handleNavClick}>About</Link>
 					<Link href="/artists" onClick={handleNavClick}>Artists</Link>
 					<Link href="/booking" onClick={handleNavClick}>Booking</Link>
