@@ -7,7 +7,7 @@ export default function Home() {
     <>
       <SeoHead
         title="Hurts So Good Tattoo Studio – Denton, TX"
-        description="Custom tattoos, professional piercings, and walk-ins welcome at Hurts So Good Tattoo Studio in Denton, TX."
+        description="Custom tattoos, professional service, and walk-ins welcome at Hurts So Good Tattoo Studio in Denton, TX."
         url="https://yourdomain.com" />
 
       <section className="hero">
@@ -32,7 +32,6 @@ export default function Home() {
           <p className="tagline">
             <span>Custom Tattoos.</span>
             <span>Walk-ins.</span>
-            <span>Professional Piercings.</span><br />
             Denton, TX 📍
           </p>
 

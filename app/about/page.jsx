@@ -37,7 +37,7 @@ export default function About() {
 						welcoming atmosphere, talented artists, and commitment to giving every client a
 						great experience. Whether you’re coming in for your first tattoo or your 15th,
 						we strive to make you feel comfortable, heard, and inspired. From bold custom pieces
-						to clean, professional piercings, our team delivers precision with personality — and customer service
+						to clean, fineline designs, our team delivers precision with personality — and customer service
 						that goes the extra mile.
 					</p>
 				</motion.div>
