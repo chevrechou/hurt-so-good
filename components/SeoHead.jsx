@@ -5,6 +5,8 @@ export default function SeoHead({ title, description, url }) {
   return (
     <Head>
       <title>{title}</title>
+      <meta name="robots" content="index, follow" />
+      <meta name="googlebot" content="index, follow" />
       <meta name="description" content={description} />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
