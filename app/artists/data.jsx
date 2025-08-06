@@ -1,11 +1,11 @@
 export const artists = [
   // Owner
   {
-    name: 'Sam “Inkmaster” Lee',
+    name: 'Junior Hernandez',
     role: 'Owner',
     style: 'Black & Grey Realism',
-    img: 'https://placehold.co/400x400',
-    ig: 'https://instagram.com/saminx',
+    img: '/artists/junior.jpg',
+    ig: 'https://instagram.com/mad.steez/',
     bio: 'Sam is the founder and lead artist of the studio, known for his intricate black & grey realism work. With over 15 years of experience, his work tells deep, emotional stories through skin.',
     carousel: [
       'https://placehold.co/400x400?text=Owner+1',
@@ -16,11 +16,11 @@ export const artists = [
 
   // Residents
   {
-    name: 'Alex “Shade” Rivera',
+    name: 'Mason',
     role: 'Resident Artist',
     style: 'Blackwork / Neo Traditional',
-    img: 'https://placehold.co/400x400',
-    ig: 'https://instagram.com/shadetattoos',
+    img: '/artists/mason.jpg',
+    ig: 'https://instagram.com/inkandsake',
     bio: 'Alex blends bold blackwork with neo traditional flair. His high-contrast tattoos are designed to stand the test of time and turn heads.',
     carousel: [
       'https://placehold.co/400x400?text=Tattoo+1',
@@ -29,11 +29,11 @@ export const artists = [
     ]
   },
   {
-    name: 'Mia Flores',
+    name: 'Dylan',
     role: 'Resident Artist',
     style: 'Fine Line / Minimal',
-    img: 'https://placehold.co/400x400',
-    ig: 'https://instagram.com/miaflores_ink',
+    img: '/artists/dylan.jpg',
+    ig: 'https://instagram.com/bydylanbaltazar',
     bio: 'Mia specializes in delicate, fine-line tattoos that capture elegance and simplicity. Her minimal designs carry deep meaning in small strokes.',
     carousel: [
       'https://placehold.co/400x400?text=Fine+1',
@@ -42,10 +42,10 @@ export const artists = [
     ]
   },
   {
-    name: 'Jun Park',
+    name: 'Jonah',
     role: 'Resident Artist',
     style: 'Color Realism',
-    img: 'https://placehold.co/400x400',
+    img: '/artists/jonah.jpg',
     ig: 'https://instagram.com/junparktattoos',
     bio: 'Jun brings life to skin through bold colors and realistic portraits. His color realism work is vibrant, emotional, and highly detailed.',
     carousel: [
@@ -55,11 +55,11 @@ export const artists = [
     ]
   },
   {
-    name: 'Nina Cruz',
+    name: 'Jessica Roberts ',
     role: 'Resident Artist',
     style: 'Traditional / Illustrative',
-    img: 'https://placehold.co/400x400',
-    ig: 'https://instagram.com/ninatatts',
+    img: '/artists/jess.jpeg',
+    ig: 'https://instagram.com/taboo.tattoos_/',
     bio: 'Nina mixes bold traditional linework with whimsical illustrative elements, drawing inspiration from folklore, nature, and comics.',
     carousel: [
       'https://placehold.co/400x400?text=Nina+1',
@@ -70,11 +70,11 @@ export const artists = [
 
   // Apprentices
   {
-    name: 'Leo Kim',
+    name: 'Sophia Lohden',
     role: 'Apprentice',
     style: 'Geometric / Dotwork',
-    img: 'https://placehold.co/400x400',
-    ig: 'https://instagram.com/leokimink',
+    img: '/artists/sofia.jpg',
+    ig: 'https://instagram.com/tats_by_sofa/',
     bio: 'Leo is focused on mastering sacred geometry and mandala designs. His dotwork style is precise, clean, and mesmerizing.',
     carousel: [
       'https://placehold.co/400x400?text=Leo+1',
@@ -83,10 +83,10 @@ export const artists = [
     ]
   },
   {
-    name: 'Emily Tran',
+    name: 'America',
     role: 'Apprentice',
     style: 'Floral / Linework',
-    img: 'https://placehold.co/400x400',
+    img: '/artists/america_2.jpg',
     ig: 'https://instagram.com/emilytattoos',
     bio: 'Emily’s artistic roots stem from watercolor painting. Her botanical tattoos reflect natural flow, balance, and feminine detail.',
     carousel: [
