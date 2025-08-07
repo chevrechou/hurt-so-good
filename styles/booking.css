@@ -1,21 +1,21 @@
 .contact-section {
   display: flex;
   flex-direction: row;
+  align-items: stretch;
+  justify-content: space-between;
   min-height: 100vh;
   background: #262626;
   color: #f5f5f5;
   overflow: hidden;
-  background-color: #262626;
 }
 
-/* Left side: video */
 .video-side {
   position: relative;
-  width: 40%;
+  flex: 1;
   overflow: hidden;
   padding: 2rem 0rem 2rem 2rem;
- 
-
+  display: flex;
+  align-items: center;
 }
 
 .contact-video {
@@ -33,143 +33,79 @@
   z-index: 1;
 }
 
-.video-caption {
-  position: absolute;
-  bottom: 2rem;
-  left: 2rem;
-  z-index: 2;
-  color: #f5f5f5;
-  top: 35px;
-  font-weight: 900;
-  margin: 1rem;
-  background-color: #3f3f3f;
-  padding: 1rem;
-  border-radius: 10px;
-  height: min-content;
-  text-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
-  width: 75%;
-  opacity: 0.8;
-
-}
-
-.video-caption h2 {
-  font-size: 1.25rem;
-  font-weight: 1000;
-  margin-bottom: 0.25rem;
-}
-
-.video-caption p {
-  font-size: 1.1rem;
-  color: #f5f5f5;
-  font-weight: 800;
-}
-
-.call-now a {
-  font-size: 1.1rem !important;
-  color: #ffcc00 !important;
-  font-weight: 600 !important;
-}
-
-/* Right side: form */
 .form-side {
-  width: 60%;
+  flex: 1;
   display: flex;
   justify-content: center;
-  padding: 2rem 0rem;
-  background-color: #262626;
+  padding: 2rem;
+  background: #262626;
+  color: #fff;
 }
 
 .glass-card {
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgba(252, 252, 252, 0.1);
+  border: 1px solid rgba(201, 201, 201, 0.8);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
   border-radius: 16px;
   padding: 2rem;
   width: 100%;
-  margin: 0rem 2rem;
-  max-width: 1000px;
-  background-color: #3f3f3f;
-  border: 1px solid rgba(201, 201, 201, 0.8);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.95);
-
+  max-width: 600px;
+  backdrop-filter: blur(12px);
+  text-align: center;
 }
 
 .glass-card h2 {
-  font-size: 1.5rem;
-  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
 }
 
-.glass-card label {
-  display: block;
-  font-size: 0.875rem;
-  margin-bottom: 0.25rem;
-}
-
-.glass-card input,
-.glass-card textarea {
-  width: 100%;
-  background: #111;
-  border: 1px solid #333;
-  border-radius: 8px;
-  padding: 0.75rem;
-  margin-bottom: 1rem;
-  color: #f5f5f5;
+.glass-card p {
   font-size: 1rem;
+  color: #ddd;
+  line-height: 1.6;
 }
-.button-wrapper{
-  margin: 2rem 0rem;
+
+.call-now {
+  margin-top: 1rem;
+  font-weight: 500;
 }
-.cta-button{
-  width: 100%;
-  position: relative;
-  height: 100%;
-  padding: 0.8rem 2rem;
-  background-color: crimson;
-  color: #f5f5f5;
+
+.call-now a {
+  color: #ffd369;
+  text-decoration: none;
+}
+
+.cta-button {
+  display: inline-block;
+  margin: 1rem 0rem;
+  background-color: #ffd369;
+  color: #000;
+  padding: 0.9rem 1.6rem;
   font-size: 1rem;
   font-weight: 600;
-  border: none;
   border-radius: 8px;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
+  text-decoration: none;
+  transition: background 0.3s ease;
 }
 
-.status {
+.cta-button:hover {
+  background-color: #e6bf50;
+}
+
+.button-wrapper {
   margin-top: 1rem;
-  font-size: 0.9rem;
 }
 
-.status-success {
-  color: #4ade80;
-}
-
-.status-error {
-  color: #f87171;
-}
-
-/* New 2-column layout styles */
-.booking-form {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-}
-
-.form-columns {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-}
-
-.form-column {
-  flex: 1 1 0;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-.instagram-embed{
+.instagram-embed {
   padding-top: 0.3rem;
-  height: 100%;
+  width: 100%;
+  height: auto;
 }
-.instagram-embed iframe{
+
+.instagram-embed iframe {
   border-radius: 12px;
   width: 100%;
   max-width: none !important;
@@ -182,39 +118,15 @@
   }
 
   .video-side {
-    padding: 2rem 2rem 0 2rem;
     display: none;
-
-    border: 1px solid rgba(255, 255, 255, 0.1);
   }
 
-  .video-side,
   .form-side {
     width: 100%;
-  }
-
-  .video-caption h2 {
-    font-size: 1.1rem;
-  }
-
-  .video-caption {
-    bottom: 1rem;
-    left: 1rem;
-  }
-
-  .video-caption p {
-    font-size: 1rem;
+    padding: 2rem 1rem;
   }
 
   .glass-card {
     margin-top: 2rem;
-  }
-
-  .form-side {
-    padding: 0rem 0rem 2rem 0rem;
-  }
-
-  .form-columns {
-    flex-direction: column;
   }
 }

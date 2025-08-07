@@ -16,7 +16,7 @@ export const artists = [
 
   // Residents
   {
-    name: 'Mason',
+    name: 'Mason Adams',
     role: 'Resident Artist',
     style: 'Blackwork / Neo Traditional',
     img: '/artists/mason.jpg',
@@ -29,7 +29,7 @@ export const artists = [
     ]
   },
   {
-    name: 'Dylan',
+    name: 'Dylan Baltazar',
     role: 'Resident Artist',
     style: 'Fine Line / Minimal',
     img: '/artists/dylan.jpg',
@@ -42,7 +42,7 @@ export const artists = [
     ]
   },
   {
-    name: 'Jonah',
+    name: 'Jonah Chisholm',
     role: 'Resident Artist',
     style: 'Color Realism',
     img: '/artists/jonah.jpg',
@@ -83,7 +83,7 @@ export const artists = [
     ]
   },
   {
-    name: 'America',
+    name: 'America Perez',
     role: 'Apprentice',
     style: 'Floral / Linework',
     img: '/artists/america_2.jpg',
@@ -96,11 +96,11 @@ export const artists = [
     ]
   },
   {
-    name: 'Rico Velez',
+    name: 'Mik Barnett',
     role: 'Apprentice',
     style: 'Script / Chicano',
     img: 'https://placehold.co/400x400',
-    ig: 'https://instagram.com/ricotatts',
+    ig: 'https://instagram.com/wildeyedboi',
     bio: 'Rico is passionate about lettering and Chicano culture. His pieces reflect bold script, family heritage, and artistic pride.',
     carousel: [
       'https://placehold.co/400x400?text=Rico+1',

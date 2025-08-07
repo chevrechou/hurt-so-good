@@ -38,13 +38,7 @@ export default function Booking() {
 						Your browser does not support the video tag.
 					</video>
 					<div className="video-overlay" />
-					<div className="video-caption">
-						<h2>Book your next tattoo</h2>
-						<p>Let us bring your vision to skin.</p>
-						<p className="call-now">
-							📞 Call us: <a href="tel:+19402437336">(940) 243-7336</a>
-						</p>
-					</div>
+
 				</motion.div>
 
 				{/* Right Side – External Google Form Button */}
@@ -60,12 +54,16 @@ export default function Booking() {
 						animate={{ scale: 1, opacity: 1 }}
 						transition={{ duration: 0.8, delay: 0.2 }}
 					>
-						<h2>Booking Consultation</h2>
+						<h2>Book Your Next Tattoo</h2>
+						<p>Fill out our secure booking form with your tattoo idea and reference photos.</p>
+
 						<div>
-							<p>
-								Fill out our secure booking form with your tattoo idea and reference photos.
+							<p>Let us bring your vision to skin.</p>
+							<p className="call-now">
+								📞 Call us: <a href="tel:+19402437336">(940) 243-7336</a>
 							</p>
 						</div>
+
 						<div className="button-wrapper">
 							<a
 								className="cta-button"
@@ -76,9 +74,11 @@ export default function Booking() {
 								Open Booking Form
 							</a>
 						</div>
+
 						<InstagramEmbed />
 					</motion.div>
 				</motion.div>
+
 			</section>
 		</>
 	);
