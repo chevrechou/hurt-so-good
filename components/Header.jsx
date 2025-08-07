@@ -14,11 +14,13 @@ export default function Header() {
 			setScrolled(window.scrollY > 50);
 		}
 		window.addEventListener('scroll', onScroll);
+		
 		return () => window.removeEventListener('scroll', onScroll);
 	}, []);
 
 	const handleNavClick = () => {
 		setMenuOpen(false);
+		window.scrollTo({ top: 0, behavior: 'smooth' });
 	};
 
 	return (
