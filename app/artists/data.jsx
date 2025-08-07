@@ -19,7 +19,7 @@ export const artists = [
     name: 'Mason Adams',
     role: 'Resident Artist',
     style: 'Blackwork / Neo Traditional',
-    img: '/artists/mason.jpg',
+    img: '/artists/mason-2.jpg',
     ig: 'https://instagram.com/inkandsake',
     bio: 'Alex blends bold blackwork with neo traditional flair. His high-contrast tattoos are designed to stand the test of time and turn heads.',
     carousel: [

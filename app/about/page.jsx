@@ -70,6 +70,24 @@ export default function About() {
 				</motion.div>
 
 				<motion.div
+					className="about-gallery"
+					initial={{ opacity: 0, y: 30 }}
+					whileInView={{ opacity: 1, y: 0 }}
+					transition={{ duration: 0.8 }}
+					viewport={{ once: true }}
+				>
+					<h2 className="gallery-title">Inside the Studio</h2>
+					<div className="gallery-grid">
+						<img src="/fun/gang.jpg" alt="Tattoo 1" />
+						<img src="/fun/triplet.jpg" alt="Tattoo 2" />
+						<img src="/fun/couple.jpg" alt="Tattoo 3" />
+						<img src="/fun/girls.jpg" alt="Tattoo 4" />
+						<img src="/fun/double.jpg" alt="Tattoo 5" />
+						<img src="/fun/cute.jpg" alt="Tattoo 6" />
+					</div>
+				</motion.div>
+
+				<motion.div
 					className="about-map"
 					initial={{ opacity: 0, y: 30 }}
 					whileInView={{ opacity: 1, y: 0 }}

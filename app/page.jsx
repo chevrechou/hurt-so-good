@@ -31,7 +31,7 @@ export default function Home() {
           <h1 className="studio-name">Hurts So Good Tattoo Studio</h1>
           <p className="tagline">
             <span>Custom Tattoos & Walk-ins.</span>
-            <br/>
+            <br />
 
             The Premier Tattoo Studio in Denton, TX 📍
           </p>
@@ -47,7 +47,10 @@ export default function Home() {
           </div>
 
           <a href="/booking" className="cta-button">Book Now</a>
+          <br /><br /><br />
+          <a href="/artists" className="cta-button">Meet the Artists</a>
         </div>
-      </section></>
+      </section >
+    </>
   );
 }
