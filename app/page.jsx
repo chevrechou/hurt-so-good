@@ -30,9 +30,7 @@ export default function Home() {
 
           <h1 className="studio-name">Hurts So Good Tattoo Studio</h1>
           <p className="tagline">
-            <span>Custom Tattoos &</span>
-            <br/>
-            <span>Walk-ins.</span>
+            <span>Custom Tattoos & Walk-ins.</span>
             <br/>
 
             The Premier Tattoo Studio in Denton, TX 📍
