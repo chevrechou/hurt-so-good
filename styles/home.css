@@ -1,7 +1,7 @@
 .hero {
   position: relative;
   width: 100%;
-  height: 100vh;
+  height: 100dvh;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -118,6 +118,7 @@
 @media (max-width: 768px) {
   .hero {
     position: relative;
+    align-items: baseline;
   }
 
   .hero-content.glass {
@@ -126,6 +127,7 @@
     padding: 2rem 1.5rem;
     top: 0px;
     margin: 1.5rem 1.5rem ;
+    margin-top:4rem;
 
   }
 
