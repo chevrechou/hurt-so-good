@@ -11,8 +11,16 @@ const nextConfig = {
         headers: [
           {
             key: 'Content-Security-Policy',
-            value:
-              "default-src 'self'; script-src 'self' https://www.instagram.com https://platform.instagram.com; frame-src https://www.instagram.com; style-src 'self' 'unsafe-inline'; img-src * data: blob:; connect-src 'self'; font-src 'self'; object-src 'none';",
+            value: `
+              default-src 'self';
+              script-src 'self' 'unsafe-inline' https://www.instagram.com https://platform.instagram.com;
+              frame-src https://www.instagram.com;
+              style-src 'self' 'unsafe-inline';
+              img-src * data: blob:;
+              connect-src 'self';
+              font-src 'self';
+              object-src 'none';
+            `.replace(/\s{2,}/g, ' ').trim(),
           },
           {
             key: 'X-Content-Type-Options',
