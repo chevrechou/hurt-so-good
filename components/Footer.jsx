@@ -41,7 +41,7 @@ export default function Footer() {
 								<FaInstagram />
 							</a>
 							<a
-								href="https://maps.google.com?q=Hurts+So+Good+Tattoo+Studio"
+								href="https://maps.app.goo.gl/XwgopKXYbV3fsevZ8"
 								target="_blank"
 								rel="noreferrer"
 								aria-label="Google Maps"
