@@ -18,7 +18,8 @@
 }
 
 .footer-left,
-.footer-center {
+.footer-centerm
+.footer-right {
   flex: 1;
   min-width: 180px;
 }
@@ -62,7 +63,9 @@ h4 {
 .footer-right {
   text-align: left;
   display: flex !important;
-  gap: 1.5rem;
+  gap: 2.2rem;
+  flex: 1 1;
+  justify-content: flex-end;
 
 }
 
