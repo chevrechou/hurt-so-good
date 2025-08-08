@@ -1,5 +1,4 @@
 import '../styles/global.css';
-import '../styles/site.css';
 import Header from '../components/Header.jsx';
 import Footer from '../components/Footer';
 import { Inter } from 'next/font/google';
