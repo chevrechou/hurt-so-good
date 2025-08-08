@@ -104,7 +104,7 @@ export default function About() {
 						referrerPolicy="no-referrer-when-downgrade"
 					></iframe>
 					<a
-						href="https://www.google.com/maps/place/Hurts+So+Good+Tattoo+Studio/@33.2153197,-97.1320273,17z"
+						href="https://maps.app.goo.gl/XwgopKXYbV3fsevZ8"
 						target="_blank"
 						rel="noopener noreferrer"
 						className="map-link"
