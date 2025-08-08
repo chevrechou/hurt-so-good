@@ -14,7 +14,7 @@ const nextConfig = {
             value: `
               default-src 'self';
               script-src 'self' 'unsafe-inline' https://www.instagram.com https://platform.instagram.com;
-              frame-src https://www.instagram.com;
+              frame-src https://www.instagram.com https://www.google.com https://maps.googleapis.com;
               style-src 'self' 'unsafe-inline';
               img-src * data: blob:;
               connect-src 'self';
