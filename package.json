@@ -22,6 +22,7 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
+    "@fullhuman/postcss-purgecss": "^7.0.2",
     "eslint": "^9",
     "eslint-config-next": "15.4.4",
     "postcss-preset-env": "^10.2.4"
