@@ -1,4 +1,4 @@
-.contact-section {
+.booking-page .contact-section {
   display: flex;
   flex-direction: row;
   align-items: stretch;
@@ -9,16 +9,16 @@
   overflow: hidden;
 }
 
-.video-side {
+.booking-page .video-side {
   position: relative;
-  width:40%;
+  width: 40%;
   overflow: hidden;
   padding: 2rem 0rem 2rem 2rem;
   display: flex;
   align-items: center;
 }
 
-.contact-video {
+.booking-page .contact-video {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -27,14 +27,14 @@
   border: 1px solid rgba(201, 201, 201, 0.8);
 }
 
-.video-overlay {
+.booking-page .video-overlay {
   position: absolute;
   inset: 0;
   z-index: 1;
 }
 
-.form-side {
-  width:60%;
+.booking-page .form-side {
+  width: 60%;
   display: flex;
   justify-content: center;
   padding: 2rem;
@@ -42,7 +42,7 @@
   color: #f5f5f5;
 }
 
-.glass-card {
+.booking-page .glass-card {
   background: rgba(252, 252, 252, 0.1);
   border: 1px solid rgba(201, 201, 201, 0.8);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
@@ -53,7 +53,7 @@
   text-align: center;
 }
 
-.glass-card h2 {
+.booking-page .glass-card h2 {
   font-size: 2rem;
   margin-bottom: 0.5rem;
   color: #f5f5f5;
@@ -61,24 +61,24 @@
   letter-spacing: 0.5px;
 }
 
-.glass-card p {
+.booking-page .glass-card p {
   font-size: 1rem;
   color: #ddd;
   line-height: 1.6;
   font-weight: 600;
 }
 
-.call-now {
+.booking-page .call-now {
   margin-top: 1rem;
   font-weight: 500;
 }
 
-.call-now a {
+.booking-page .call-now a {
   color: #ffd369;
   text-decoration: none;
 }
 
-.cta-button {
+.booking-page .cta-button {
   display: inline-block;
   margin: 1rem 0rem;
   background-color: #ffd369;
@@ -91,21 +91,21 @@
   transition: background 0.3s ease;
 }
 
-.cta-button:hover {
+.booking-page .cta-button:hover {
   background-color: #e6bf50;
 }
 
-.button-wrapper {
+.booking-page .button-wrapper {
   margin-top: 1rem;
 }
 
-.instagram-embed {
+.booking-page .instagram-embed {
   padding-top: 0.3rem;
   width: 100%;
   height: auto;
 }
 
-.instagram-embed iframe {
+.booking-page .instagram-embed iframe {
   border-radius: 12px !important;
   width: 100% !important;
   max-width: none !important;
@@ -113,20 +113,20 @@
 
 /* Responsive */
 @media (max-width: 960px) {
-  .contact-section {
+  .booking-page .contact-section {
     flex-direction: column;
   }
 
-  .video-side {
+  .booking-page .video-side {
     display: none;
   }
 
-  .form-side {
+  .booking-page .form-side {
     width: 100%;
     padding: 2rem 1rem;
   }
 
-  .glass-card {
+  .booking-page .glass-card {
     margin-top: 2rem;
   }
 }
