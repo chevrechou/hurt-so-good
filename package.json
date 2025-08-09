@@ -23,7 +23,8 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3",
     "eslint": "^9",
-    "eslint-config-next": "15.4.4"
+    "eslint-config-next": "15.4.4",
+    "postcss-preset-env": "^10.2.4"
   },
   "resolutions": {
     "string.prototype.trimstart": "1.0.5"

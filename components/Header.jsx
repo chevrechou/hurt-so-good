@@ -28,12 +28,12 @@ export default function Header() {
 			<div className="container header-inner">
 				<Link href="/" className="logo">
 					<div className="logo-text">
-						<div>Hurts So Good</div>
+						<h2>Hurts So Good</h2>
 						<Image
 							src="/logo.jpg"
 							alt="Hurts So Good Tattoo Studio Logo"
-							width={40}
-							height={40}
+							width={50}
+							height={50}
 							className="logo-image"
 						/>
 					</div>

@@ -4,11 +4,11 @@ import { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import '../../styles/booking.css';
 import SeoHead from '../../components/SeoHead';
-import InstagramEmbed from '../../components/InstagramEmbed';
+import dynamic from 'next/dynamic';
 
 export default function Booking() {
 	const videoRef = useRef(null);
-
+	const InstagramEmbed = dynamic(() => import('../../components/InstagramEmbed'), { ssr: false });
 	return (
 		<>
 			<SeoHead
