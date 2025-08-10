@@ -9,7 +9,7 @@ import dynamic from 'next/dynamic';
 
 export default function Booking() {
 	const videoRef = useRef(null);
-	const site = 'https://hurtssogoodtattoo.com';
+	const site = 'https://hurtssogoodtattoos.com';
 	const pageUrl = `${site}/booking`;
 	const InstagramEmbed = dynamic(() => import('../../components/InstagramEmbed'), { ssr: false });
 
@@ -79,7 +79,7 @@ export default function Booking() {
 							<div className="button-wrapper">
 								<a
 									className="cta-button"
-									href="https://forms.gle/aXChoF1UXQLjXYm49"
+									href="https://forms.gle/aoCT5nuuRP9yWe7RA"
 									target="_blank"
 									rel="noopener noreferrer"
 								>

@@ -3,7 +3,7 @@ const fs = require('fs');
 const { SitemapStream, streamToPromise } = require('sitemap');
 const { Readable } = require('stream');
 
-const baseUrl = 'https://hurt-so-good.vercel.app';
+const baseUrl = 'https://hurtssogoodtattoos.com';
 
 const pages = [
   { url: '/', changefreq: 'monthly', priority: 1.0 },

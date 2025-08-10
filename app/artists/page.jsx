@@ -23,7 +23,7 @@ function slugify(name) {
 }
 
 export default function Artists() {
-  const site = 'https://hurtssogoodtattoo.com';
+  const site = 'https://hurtssogoodtattoos.com';
   const pageUrl = `${site}/artists`;
   const ogImage = `${site}/logo.jpg`;
 

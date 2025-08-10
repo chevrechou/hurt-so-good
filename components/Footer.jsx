@@ -34,7 +34,7 @@ export default function Footer() {
 						<h4>Follow Us</h4>
 						<div className="footer-icons">
 							<a
-								href="https://www.instagram.com/hurtssogoodtattoostudio/"
+								href="https://www.instagram.com/hurtssogoodtattoosstudio/"
 								target="_blank"
 								rel="noreferrer"
 								aria-label="Instagram"

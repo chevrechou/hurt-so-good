@@ -6,7 +6,7 @@ import SeoHead from '../components/SeoHead';
 import BreadcrumbsLd from '../components/BreadcrumbsLd';
 
 export default function Home() {
-  const site = 'https://hurtssogoodtattoo.com';
+  const site = 'https://hurtssogoodtattoos.com';
   const logo = `${site}/og-logo.png`;
 
   return (
@@ -43,7 +43,7 @@ export default function Home() {
             // Denton square coords
             geo: { "@type": "GeoCoordinates", latitude: 33.2148, longitude: -97.1331 },
             sameAs: [
-              "https://www.instagram.com/hurtssogoodtattoo",
+              "https://www.instagram.com/hurtssogoodtattoos",
               "https://maps.app.goo.gl/MT8n6U23sYCp3c2K9"
             ],
             openingHoursSpecification: [

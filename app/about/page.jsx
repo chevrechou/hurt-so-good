@@ -7,7 +7,7 @@ import SeoHead from '../../components/SeoHead';
 import BreadcrumbsLd from '../../components/BreadcrumbsLd';
 
 export default function About() {
-	const site = 'https://hurtssogoodtattoo.com';
+	const site = 'https://hurtssogoodtattoos.com';
 	const pageUrl = `${site}/about`;
 	const ogImage = `${site}/logo.jpg`;
 
@@ -45,7 +45,7 @@ export default function About() {
 								addressCountry: "US"
 							},
 							sameAs: [
-								"https://www.instagram.com/hurtssogoodtattoo",
+								"https://www.instagram.com/hurtssogoodtattoos",
 								"https://maps.app.goo.gl/MT8n6U23sYCp3c2K9"
 							]
 						}

@@ -26,8 +26,8 @@ export default function InstagramEmbed() {
       <div
         dangerouslySetInnerHTML={{
           __html: `
-          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/hurtssogoodtattoostudio/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#f5f5f5; border:0; border-radius:3px; box-shadow:0 0 1px rgba(0,0,0,0.5), 0 1px 10px rgba(0,0,0,0.15); margin: 1px auto; max-width:540px; min-width:326px; padding:0; width:99.375%;">
-            <a href="https://www.instagram.com/hurtssogoodtattoostudio/?utm_source=ig_embed&amp;utm_campaign=loading" target="_blank" rel="noopener noreferrer">
+          <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/hurtssogoodtattoosstudio/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#f5f5f5; border:0; border-radius:3px; box-shadow:0 0 1px rgba(0,0,0,0.5), 0 1px 10px rgba(0,0,0,0.15); margin: 1px auto; max-width:540px; min-width:326px; padding:0; width:99.375%;">
+            <a href="https://www.instagram.com/hurtssogoodtattoosstudio/?utm_source=ig_embed&amp;utm_campaign=loading" target="_blank" rel="noopener noreferrer">
               View this profile on Instagram
             </a>
           </blockquote>

@@ -11,7 +11,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
-  metadataBase: new URL('https://hurtssogoodtattoo.com'),
+  metadataBase: new URL('https://hurtssogoodtattoos.com'),
   title: {
     default: 'Hurts So Good Tattoo Studio | Tattoo Shop in Denton, TX',
     template: '%s | Hurts So Good Tattoo Studio',
@@ -47,9 +47,9 @@ export default function RootLayout({ children }) {
     '@context': 'https://schema.org',
     '@type': 'TattooParlor',
     name: 'Hurts So Good Tattoo Studio',
-    url: 'https://hurtssogoodtattoo.com',
-    image: 'https://hurtssogoodtattoo.com/logo.jpg',
-    logo: 'https://hurtssogoodtattoo.com/logo.jpg',
+    url: 'https://hurtssogoodtattoos.com',
+    image: 'https://hurtssogoodtattoos.com/logo.jpg',
+    logo: 'https://hurtssogoodtattoos.com/logo.jpg',
     telephone: '+1-940-243-7336',
     address: {
       '@type': 'PostalAddress',
@@ -60,7 +60,7 @@ export default function RootLayout({ children }) {
       addressCountry: 'US',
     },
     sameAs: [
-      'https://www.instagram.com/hurtssogoodtattoo',
+      'https://www.instagram.com/hurtssogoodtattoos',
       'https://maps.app.goo.gl/MT8n6U23sYCp3c2K9',
     ],
   };
