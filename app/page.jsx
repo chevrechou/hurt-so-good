@@ -136,8 +136,8 @@ export default function Home() {
             <Image
               src="/logo.jpg"
               alt="Hurts So Good Tattoo Studio logo"
-              width={320}
-              height={320}
+              width={290}
+              height={290}
               className="hero-logo"
               priority
             />
