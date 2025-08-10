@@ -10,7 +10,6 @@ const pages = [
   { url: '/about', changefreq: 'yearly', priority: 0.8 },
   { url: '/booking', changefreq: 'weekly', priority: 0.9 },
   { url: '/artists', changefreq: 'monthly', priority: 0.9 },
-  { url: '/contact', changefreq: 'yearly', priority: 0.6 },
   // Add more pages if needed
 ];
 

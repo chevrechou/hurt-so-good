@@ -56,7 +56,7 @@ export default function Header() {
 					<Link href="/about" onClick={handleNavClick}>About</Link>
 					<Link href="/artists" onClick={handleNavClick}>Artists</Link>
 					<Link href="/booking" onClick={handleNavClick}>Booking</Link>
-					<Link href="https://www.instagram.com/hurtssogoodtattoosstudio/"
+					<Link href="https://www.instagram.com/hurtssogoodtattoostudio/"
 						className='social-link'
 						target="_blank"
 						rel="noreferrer" >
