@@ -25,9 +25,10 @@ export default function Footer() {
 				{/* Right: Social Links */}
 				<div className="footer-right">
 					<div className='footer-info'>
-						<h4>Hours</h4>
-						<p>Sunday–Thursday: 12PM – 12AM</p>
-						<p>Friday & Saturday: 12PM – 2AM</p>
+						<h3>Hours</h3>
+						<p><strong>Monday – Thursday:</strong> 12 PM – 12 AM</p>
+						<p><strong>Friday & Saturday:</strong> 12 PM – 2 AM</p>
+						<p><strong>Sunday:</strong> 12 PM – 12 AM</p>
 					</div>
 					<div className='footer-info'>
 						<h4>Follow Us</h4>

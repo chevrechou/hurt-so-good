@@ -37,32 +37,34 @@ export default function ArtistCard({ artist }) {
             </div>
           </div>
 
-          <button className="see-work">See Work</button>
+          {artist.carousel.length > 0 && <button className="see-work">See Work</button>}
         </div>
       </div>
 
-      <AnimatePresence>
-        {open && (
-          <motion.div
-            className="accordion-content"
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.5, ease: 'easeInOut' }}
-          >
-            <div className="carousel">
-              {artist.carousel.map((img, i) => (
-                <img
-                  key={i}
-                  src={img}
-                  alt={`Tattoo ${i + 1}`}
-                  className="carousel-image"
-                />
-              ))}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {artist.carousel.length > 0 &&
+        <AnimatePresence>
+          {open && (
+            <motion.div
+              className="accordion-content"
+              initial={{ height: 0, opacity: 0 }}
+              animate={{ height: 'auto', opacity: 1 }}
+              exit={{ height: 0, opacity: 0 }}
+              transition={{ duration: 0.5, ease: 'easeInOut' }}
+            >
+              <div className="carousel">
+                {artist.carousel.map((img, i) => (
+                  <img
+                    key={i}
+                    src={img}
+                    alt={`Tattoo ${i + 1}`}
+                    className="carousel-image"
+                  />
+                ))}
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+      }
     </div>
   );
 }

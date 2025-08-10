@@ -15,7 +15,8 @@ export default function About() {
 		<>
 			<SeoHead
 				title="About Our Artists | Hurts So Good Tattoo Studio, Denton TX"
-				description="Meet our Denton tattoo artists. See the styles we love and what inspires our work in black and grey, color realism, fine line, and more."
+				description="Hurts So Good Tattoo Studio is a top-rated tattoo shop in Denton, TX, offering custom tattoos, 
+								color realism, black and grey, and fine line designs. Friendly artists, clean work, and a comfortable experience from idea to aftercare."
 				url={pageUrl}
 				image={ogImage}
 			/>
@@ -82,6 +83,8 @@ export default function About() {
 						Our team is known for a friendly vibe, clean work, and strong customer care.
 						First tattoo or fifteenth, we keep you comfortable and involved from idea to aftercare.
 						From bold custom pieces to clean fine line designs, we aim for precision and great service.
+						Convenient parking is available, and we are located on a busy vendor street near popular restaurants,
+						making us a favorite spot for locals and visitors alike.
 					</p>
 				</motion.div>
 
@@ -111,9 +114,12 @@ export default function About() {
 					viewport={{ once: true }}
 				>
 					<p>
-						Our artists travel to national conventions and bring new ideas back to the studio.
-						Styles include black and grey realism, traditional Americana, fine line, Japanese, and geometric.
-						We collaborate closely so your tattoo feels personal and looks great for years.
+						Our artists bring years of experience and a true passion for the craft, traveling to national conventions
+						to stay inspired and bring fresh ideas back to the studio. We offer a wide range of styles including black
+						and grey realism, blackwork, American traditional, fine line, Japanese, and geometric. More than just skilled
+						professionals, we pride ourselves on being friendly, approachable, and welcoming to everyone who walks through
+						our doors. We take the time to listen, collaborate, and make sure your tattoo feels personal, meaningful, and
+						looks amazing for years to come.
 					</p>
 				</motion.div>
 
@@ -142,6 +148,7 @@ export default function About() {
 					transition={{ duration: 0.8 }}
 					viewport={{ once: true }}
 				>
+					<h1>Visit Us</h1>
 					<iframe
 						title="Hurts So Good Tattoo Studio map, Denton TX"
 						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3349.748790377379!2d-97.13202732425027!3d33.215319673509566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864dca5aa0198993%3A0x42bbfe56fb7fa7b!2sHurts%20So%20Good%20Tattoo%20Studio!5e0!3m2!1sen!2sus!4v1721840000000"
@@ -150,6 +157,7 @@ export default function About() {
 						loading="lazy"
 						referrerPolicy="no-referrer-when-downgrade"
 					/>
+
 					<a
 						href="https://maps.app.goo.gl/MT8n6U23sYCp3c2K9"
 						target="_blank"

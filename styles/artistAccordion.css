@@ -94,13 +94,13 @@
 
 .artist-info-right {
   flex: 2;
-  font-size: 1rem;
-  line-height: 1.5;
+  font-size: 1.2rem;
+  line-height: 1.7;
   font-weight: 500;
 }
 
 .artist-name {
-  font-size: 1.32rem;
+  font-size: 1.5rem;
   font-weight: 700;
 }
 
@@ -108,11 +108,12 @@
   color: #999;
   font-weight: 500;
   margin-bottom: 0.25rem;
+  font-size: 1.1rem;
 }
 
 .artist-style {
   margin-top: 0.5rem;
-  font-size: 1rem;
+  font-size: 1.2rem;
 }
 
 .ig-link {
@@ -123,6 +124,7 @@
   font-weight: 600;
   text-decoration: none;
   margin-top: 0.5rem;
+  font-size: 1.2rem;
 }
 
 .ig-link:hover {
@@ -141,6 +143,7 @@
   transition: background 0.3s ease;
   margin-top: 0.75rem;
   max-width: fit-content;
+  font-size: 1.1rem;
 }
 
 .see-work:hover {

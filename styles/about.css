@@ -22,10 +22,8 @@
 
 .about-text {
   flex: 1 1 50%;
-  font-size: 1.2rem;
-  ;
   min-width: 300px;
-  padding: 2rem 5rem;
+  padding: 2rem 10rem;
 }
 
 .about-text h1 {
@@ -36,8 +34,8 @@
 
 .about-text p {
   margin-bottom: 1.25rem;
-  line-height: 1.6;
-  font-size: 1.2rem;
+  line-height: 1.8;
+  font-size: 1.3rem;
 }
 
 /* Video */
@@ -118,6 +116,7 @@
   border-radius: 1rem;
   max-width: 100%;
   height: 350px;
+  margin-top: 2.4rem;
 }
 
 .map-link {

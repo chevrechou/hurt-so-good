@@ -145,7 +145,7 @@ export default function Home() {
 
           <a href="/booking" className="cta-button">Book Now</a>
           <br /><br /><br />
-          <a href="/artists" className="cta-button">Meet the Artists</a>
+          <a href="/artists" className="cta-button">Meet Our Artists</a>
         </div>
       </section>
     </>

@@ -8,9 +8,7 @@ export const artists = [
     ig: 'https://instagram.com/mad.steez/',
     bio: 'Sam is the founder and lead artist of the studio, known for his intricate black & grey realism work. With over 15 years of experience, his work tells deep, emotional stories through skin.',
     carousel: [
-      'https://placehold.co/400x400?text=Owner+1',
-      'https://placehold.co/400x400?text=Owner+2',
-      'https://placehold.co/400x400?text=Owner+3'
+
     ]
   },
 
