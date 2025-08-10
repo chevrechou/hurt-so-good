@@ -6,10 +6,8 @@ export const artists = [
     style: 'Black & Grey Realism',
     img: '/artists/junior.jpg',
     ig: 'https://instagram.com/mad.steez/',
-    bio: 'Sam is the founder and lead artist of the studio, known for his intricate black & grey realism work. With over 15 years of experience, his work tells deep, emotional stories through skin.',
-    carousel: [
-
-    ]
+    bio: 'Owner and lead artist focusing on black and grey realism. Smooth gradients, precise detail, and story driven work from portraits to large compositions built to age well.',
+    carousel: []
   },
 
   // Residents
@@ -19,7 +17,7 @@ export const artists = [
     style: 'Blackwork / Neo Traditional',
     img: '/artists/mason-2.jpg',
     ig: 'https://instagram.com/inkandsake',
-    bio: 'Alex blends bold blackwork with neo traditional flair. His high-contrast tattoos are designed to stand the test of time and turn heads.',
+    bio: 'Mason blends graphic blackwork with traditional color. Expect bold line weight, clear silhouettes, and balanced compositions that read strong from across the room.',
     carousel: [
       'https://placehold.co/400x400?text=Tattoo+1',
       'https://placehold.co/400x400?text=Tattoo+2',
@@ -29,10 +27,10 @@ export const artists = [
   {
     name: 'Dylan Baltazar',
     role: 'Resident Artist',
-    style: 'Fine Line / Minimal',
+    style: 'Script / Minimal',
     img: '/artists/dylan.jpg',
     ig: 'https://instagram.com/bydylanbaltazar',
-    bio: 'Mia specializes in delicate, fine-line tattoos that capture elegance and simplicity. Her minimal designs carry deep meaning in small strokes.',
+    bio: 'Dylan specializes in script and minimal work. Clean micro details, delicate florals, and thoughtful negative space designed to heal crisp and photograph beautifully.',
     carousel: [
       'https://placehold.co/400x400?text=Fine+1',
       'https://placehold.co/400x400?text=Fine+2',
@@ -45,7 +43,7 @@ export const artists = [
     style: 'Color Realism',
     img: '/artists/jonah.jpg',
     ig: 'https://instagram.com/junparktattoos',
-    bio: 'Jun brings life to skin through bold colors and realistic portraits. His color realism work is vibrant, emotional, and highly detailed.',
+    bio: 'Jonah brings reference images to life with saturated palettes and soft blends. Portraits, wildlife, and pop culture pieces with believable texture and depth.',
     carousel: [
       'https://placehold.co/400x400?text=Color+1',
       'https://placehold.co/400x400?text=Color+2',
@@ -53,16 +51,16 @@ export const artists = [
     ]
   },
   {
-    name: 'Jessica Roberts ',
+    name: 'Jessica Roberts',
     role: 'Resident Artist',
-    style: 'Traditional / Illustrative',
+    style: 'Black & Grey Realism',
     img: '/artists/jess.jpeg',
     ig: 'https://instagram.com/taboo.tattoos_/',
-    bio: 'Nina mixes bold traditional linework with whimsical illustrative elements, drawing inspiration from folklore, nature, and comics.',
+    bio: 'Jessica creates striking black and grey realism pieces with smooth shading and lifelike detail. Her work captures emotion and depth, whether it is portraits, nature scenes, or custom concepts.',
     carousel: [
-      'https://placehold.co/400x400?text=Nina+1',
-      'https://placehold.co/400x400?text=Nina+2',
-      'https://placehold.co/400x400?text=Nina+3'
+      'https://placehold.co/400x400?text=Jess+1',
+      'https://placehold.co/400x400?text=Jess+2',
+      'https://placehold.co/400x400?text=Jess+3'
     ]
   },
 
@@ -73,11 +71,11 @@ export const artists = [
     style: 'Geometric / Dotwork',
     img: '/artists/sofia.jpg',
     ig: 'https://instagram.com/tats_by_sofa/',
-    bio: 'Leo is focused on mastering sacred geometry and mandala designs. His dotwork style is precise, clean, and mesmerizing.',
+    bio: 'Sophia studies geometric layout and dotwork shading. Precise mandalas, symmetry, and patient stippling that create calm, meditative patterns tailored to the body.',
     carousel: [
-      'https://placehold.co/400x400?text=Leo+1',
-      'https://placehold.co/400x400?text=Leo+2',
-      'https://placehold.co/400x400?text=Leo+3'
+      'https://placehold.co/400x400?text=Sophia+1',
+      'https://placehold.co/400x400?text=Sophia+2',
+      'https://placehold.co/400x400?text=Sophia+3'
     ]
   },
   {
@@ -86,11 +84,11 @@ export const artists = [
     style: 'Floral / Linework',
     img: '/artists/america_2.jpg',
     ig: 'https://instagram.com/emilytattoos',
-    bio: 'Emily’s artistic roots stem from watercolor painting. Her botanical tattoos reflect natural flow, balance, and feminine detail.',
+    bio: 'America focuses on floral and linework. Graceful stems, fine petal detail, and custom bouquets placed to flow with natural anatomy.',
     carousel: [
-      'https://placehold.co/400x400?text=Emily+1',
-      'https://placehold.co/400x400?text=Emily+2',
-      'https://placehold.co/400x400?text=Emily+3'
+      'https://placehold.co/400x400?text=America+1',
+      'https://placehold.co/400x400?text=America+2',
+      'https://placehold.co/400x400?text=America+3'
     ]
   },
   {
@@ -99,11 +97,11 @@ export const artists = [
     style: 'Script / Chicano',
     img: 'https://placehold.co/400x400',
     ig: 'https://instagram.com/wildeyedboi',
-    bio: 'Rico is passionate about lettering and Chicano culture. His pieces reflect bold script, family heritage, and artistic pride.',
+    bio: 'Mik is building a portfolio of script and Chicano inspired lettering. Elegant calligraphy, black and grey flourishes, and meaningful dedication pieces with strong readability.',
     carousel: [
-      'https://placehold.co/400x400?text=Rico+1',
-      'https://placehold.co/400x400?text=Rico+2',
-      'https://placehold.co/400x400?text=Rico+3'
+      'https://placehold.co/400x400?text=Mik+1',
+      'https://placehold.co/400x400?text=Mik+2',
+      'https://placehold.co/400x400?text=Mik+3'
     ]
   }
 ];
