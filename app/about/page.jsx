@@ -1,16 +1,62 @@
 'use client';
+
+import Script from 'next/script';
 import '../../styles/about.css';
-import Head from 'next/head';
 import { motion } from 'framer-motion';
 import SeoHead from '../../components/SeoHead';
+import BreadcrumbsLd from '../../components/BreadcrumbsLd';
 
 export default function About() {
+	const site = 'https://hurtssogoodtattoo.com';
+	const pageUrl = `${site}/about`;
+	const ogImage = `${site}/logo.jpg`;
+
 	return (
 		<>
 			<SeoHead
-				title="About Our Artists – Hurts So Good Tattoo Studio"
-				description="Meet our team of talented tattoo artists and learn about their unique styles and inspirations."
-				url="https://yourdomain.com/about"
+				title="About Our Artists | Hurts So Good Tattoo Studio, Denton TX"
+				description="Meet our Denton tattoo artists. See the styles we love and what inspires our work in black and grey, color realism, fine line, and more."
+				url={pageUrl}
+				image={ogImage}
+			/>
+
+			{/* Schema.org JSON-LD for AboutPage + LocalBusiness */}
+			<Script id="ld-about" type="application/ld+json"
+				dangerouslySetInnerHTML={{
+					__html: JSON.stringify({
+						"@context": "https://schema.org",
+						"@type": "AboutPage",
+						name: "About Our Artists",
+						url: pageUrl,
+						mainEntity: {
+							"@type": "TattooParlor",
+							name: "Hurts So Good Tattoo Studio",
+							url: site,
+							image: ogImage,
+							logo: ogImage,
+							telephone: "+1-940-243-7336",
+							address: {
+								"@type": "PostalAddress",
+								streetAddress: "135 E Hickory St",
+								addressLocality: "Denton",
+								addressRegion: "TX",
+								postalCode: "76201",
+								addressCountry: "US"
+							},
+							sameAs: [
+								"https://www.instagram.com/hurtssogoodtattoo",
+								"https://maps.app.goo.gl/MT8n6U23sYCp3c2K9"
+							]
+						}
+					})
+				}}
+			/>
+
+			<BreadcrumbsLd
+				items={[
+					{ name: 'Home', url: site },
+					{ name: 'About', url: `${site}/about` },
+				]}
 			/>
 
 
@@ -19,7 +65,7 @@ export default function About() {
 					className="about-header"
 					initial={{ opacity: 0, y: -40 }}
 					animate={{ opacity: 1, y: 0 }}
-					transition={{ duration: 0.8 }}
+					transition={{ duration: 1.2 }}
 				>
 					<h1>About Us</h1>
 				</motion.div>
@@ -32,13 +78,10 @@ export default function About() {
 					viewport={{ once: true }}
 				>
 					<p>
-						We’re more than a tattoo shop — we’re a creative home for body art. At Hurts So Good Tattoo Studio,
-						we’re proud to be one of the highest-rated shops in Denton, Texas known for our
-						welcoming atmosphere, talented artists, and commitment to giving every client a
-						great experience. Whether you’re coming in for your first tattoo or your 15th,
-						we strive to make you feel comfortable, heard, and inspired. From bold custom pieces
-						to clean, fineline designs, our team delivers precision with personality — and customer service
-						that goes the extra mile.
+						We are more than a tattoo shop — we are a creative home for body art in Denton, Texas.
+						Our team is known for a friendly vibe, clean work, and strong customer care.
+						First tattoo or fifteenth, we keep you comfortable and involved from idea to aftercare.
+						From bold custom pieces to clean fine line designs, we aim for precision and great service.
 					</p>
 				</motion.div>
 
@@ -49,7 +92,15 @@ export default function About() {
 					transition={{ duration: 1 }}
 					viewport={{ once: true }}
 				>
-					<video src="/tattoo-3.mp4" autoPlay muted loop playsInline preload="none" />
+					<video
+						src="/tattoo-3.mp4"
+						autoPlay
+						muted
+						loop
+						playsInline
+						preload="none"
+						poster="/fallback.jpg"
+					/>
 				</motion.div>
 
 				<motion.div
@@ -60,12 +111,9 @@ export default function About() {
 					viewport={{ once: true }}
 				>
 					<p>
-						Our artists don’t just stay local — we regularly attend national tattoo
-						conventions, staying inspired and bringing fresh styles back to the shop.
-						Each artist brings their own passion and expertise, covering a wide range of
-						styles including Black & Grey realism, Traditional Americana, fine line,
-						Japanese, and geometric. Whatever your vision, we’ll collaborate with you to create something
-						truly personal. At Hurts So Good, we believe tattoos should be more than just ink — they should be unforgettable.
+						Our artists travel to national conventions and bring new ideas back to the studio.
+						Styles include black and grey realism, traditional Americana, fine line, Japanese, and geometric.
+						We collaborate closely so your tattoo feels personal and looks great for years.
 					</p>
 				</motion.div>
 
@@ -78,12 +126,12 @@ export default function About() {
 				>
 					<h2 className="gallery-title">Inside the Studio</h2>
 					<div className="gallery-grid">
-						<img src="/fun/gang.jpg" alt="Tattoo 1" />
-						<img src="/fun/triplet.jpg" alt="Tattoo 2" />
-						<img src="/fun/couple.jpg" alt="Tattoo 3" />
-						<img src="/fun/girls.jpg" alt="Tattoo 4" />
-						<img src="/fun/double.jpg" alt="Tattoo 5" />
-						<img src="/fun/cute.jpg" alt="Tattoo 6" />
+						<img src="/fun/gang.jpg" alt="Group at the tattoo studio in Denton" loading="lazy" />
+						<img src="/fun/triplet.jpg" alt="Three friends with fresh tattoos" loading="lazy" />
+						<img src="/fun/couple.jpg" alt="Couple tattoo session" loading="lazy" />
+						<img src="/fun/girls.jpg" alt="Friends day at the shop" loading="lazy" />
+						<img src="/fun/double.jpg" alt="Two artists at work" loading="lazy" />
+						<img src="/fun/cute.jpg" alt="Fine line script piece" loading="lazy" />
 					</div>
 				</motion.div>
 
@@ -95,16 +143,15 @@ export default function About() {
 					viewport={{ once: true }}
 				>
 					<iframe
-						title="Hurts So Good Tattoo Studio Map"
+						title="Hurts So Good Tattoo Studio map, Denton TX"
 						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3349.748790377379!2d-97.13202732425027!3d33.215319673509566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864dca5aa0198993%3A0x42bbfe56fb7fa7b!2sHurts%20So%20Good%20Tattoo%20Studio!5e0!3m2!1sen!2sus!4v1721840000000"
 						width="100%"
 						height="350"
-						allowFullScreen=""
 						loading="lazy"
 						referrerPolicy="no-referrer-when-downgrade"
-					></iframe>
+					/>
 					<a
-						href="https://maps.app.goo.gl/XwgopKXYbV3fsevZ8"
+						href="https://maps.app.goo.gl/MT8n6U23sYCp3c2K9"
 						target="_blank"
 						rel="noopener noreferrer"
 						className="map-link"
