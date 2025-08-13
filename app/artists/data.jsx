@@ -40,10 +40,10 @@ export const artists = [
   {
     name: 'Jonah Chisholm',
     role: 'Resident Artist',
-    style: 'Color Realism',
+    style: 'Calligraphy/script lettering, and ignorant.',
     img: '/artists/jonah.jpg',
-    ig: 'https://instagram.com/junparktattoos',
-    bio: 'Jonah brings reference images to life with saturated palettes and soft blends. Portraits, wildlife, and pop culture pieces with believable texture and depth.',
+    ig: 'https://instagram.com/joofnah/',
+    bio: 'Lettering specialist that also enjoys the occasional silly tattoo. Currently apprenticing but working hard every day to get on the machine. Front desk associate that enjoys art, apprenticing, and the entirety of the tattoo culture.',
     carousel: [
       'https://placehold.co/400x400?text=Color+1',
       'https://placehold.co/400x400?text=Color+2',
