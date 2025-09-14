@@ -18,11 +18,7 @@ export const artists = [
     img: '/artists/mason-2.jpg',
     ig: 'https://instagram.com/inkandsake',
     bio: 'Mason blends graphic blackwork with traditional color. Expect bold line weight, clear silhouettes, and balanced compositions that read strong from across the room.',
-    carousel: [
-      'https://placehold.co/400x400?text=Tattoo+1',
-      'https://placehold.co/400x400?text=Tattoo+2',
-      'https://placehold.co/400x400?text=Tattoo+3'
-    ]
+    carousel: []
   },
   {
     name: 'Dylan Baltazar',
@@ -31,11 +27,7 @@ export const artists = [
     img: '/artists/dylan.jpg',
     ig: 'https://instagram.com/bydylanbaltazar',
     bio: 'Dylan specializes in script and minimal work. Clean micro details, delicate florals, and thoughtful negative space designed to heal crisp and photograph beautifully.',
-    carousel: [
-      'https://placehold.co/400x400?text=Fine+1',
-      'https://placehold.co/400x400?text=Fine+2',
-      'https://placehold.co/400x400?text=Fine+3'
-    ]
+    carousel: []
   },
   {
     name: 'Jonah Chisholm',
@@ -44,11 +36,7 @@ export const artists = [
     img: '/artists/jonah.jpg',
     ig: 'https://instagram.com/joofnah/',
     bio: 'Lettering specialist that also enjoys the occasional silly tattoo. Currently apprenticing but working hard every day to get on the machine. Front desk associate that enjoys art, apprenticing, and the entirety of the tattoo culture.',
-    carousel: [
-      'https://placehold.co/400x400?text=Color+1',
-      'https://placehold.co/400x400?text=Color+2',
-      'https://placehold.co/400x400?text=Color+3'
-    ]
+    carousel: []
   },
   {
     name: 'Jessica Roberts',
@@ -57,11 +45,7 @@ export const artists = [
     img: '/artists/jess.jpeg',
     ig: 'https://instagram.com/taboo.tattoos_/',
     bio: 'Jessica creates striking black and grey realism pieces with smooth shading and lifelike detail. Her work captures emotion and depth, whether it is portraits, nature scenes, or custom concepts.',
-    carousel: [
-      'https://placehold.co/400x400?text=Jess+1',
-      'https://placehold.co/400x400?text=Jess+2',
-      'https://placehold.co/400x400?text=Jess+3'
-    ]
+    carousel: []
   },
 
   // Apprentices
@@ -72,11 +56,7 @@ export const artists = [
     img: '/artists/sofia.jpg',
     ig: 'https://instagram.com/tats_by_sofa/',
     bio: 'Sophia studies geometric layout and dotwork shading. Precise mandalas, symmetry, and patient stippling that create calm, meditative patterns tailored to the body.',
-    carousel: [
-      'https://placehold.co/400x400?text=Sophia+1',
-      'https://placehold.co/400x400?text=Sophia+2',
-      'https://placehold.co/400x400?text=Sophia+3'
-    ]
+    carousel: []
   },
   {
     name: 'America Perez',
@@ -85,11 +65,7 @@ export const artists = [
     img: '/artists/america_2.jpg',
     ig: 'https://instagram.com/emilytattoos',
     bio: 'America focuses on floral and linework. Graceful stems, fine petal detail, and custom bouquets placed to flow with natural anatomy.',
-    carousel: [
-      'https://placehold.co/400x400?text=America+1',
-      'https://placehold.co/400x400?text=America+2',
-      'https://placehold.co/400x400?text=America+3'
-    ]
+    carousel: []
   },
   {
     name: 'Mik Barnett',
@@ -98,10 +74,6 @@ export const artists = [
     img: 'https://placehold.co/400x400',
     ig: 'https://instagram.com/wildeyedboi',
     bio: 'Mik is building a portfolio of script and Chicano inspired lettering. Elegant calligraphy, black and grey flourishes, and meaningful dedication pieces with strong readability.',
-    carousel: [
-      'https://placehold.co/400x400?text=Mik+1',
-      'https://placehold.co/400x400?text=Mik+2',
-      'https://placehold.co/400x400?text=Mik+3'
-    ]
+    carousel: []
   }
 ];
