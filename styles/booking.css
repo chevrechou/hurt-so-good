@@ -109,7 +109,7 @@
 .booking-page .instagram-embed iframe {
   border-radius: 12px !important;
   width: 100% !important;
-  max-width: none !important;
+  min-width: 250px !important;
 }
 
 /* Responsive */
