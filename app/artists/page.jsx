@@ -48,8 +48,8 @@ export default function Artists() {
   return (
     <>
       <SeoHead
-        title="Tattoo Artists in Denton, TX | Hurts So Good Tattoo Studio"
-        description="Meet our Denton tattoo artists. Browse styles and portfolios, then book your session."
+        title="About Our Artists | Hurts So Good Tattoo Studio - Denton & Austin, TX"
+        description="Meet our Artists tattoo artists. Browse styles and portfolios, then book your session."
         url={pageUrl}
         image={ogImage}
       />

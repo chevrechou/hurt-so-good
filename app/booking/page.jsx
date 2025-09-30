@@ -16,8 +16,8 @@ export default function Booking() {
 	return (
 		<>
 			<SeoHead
-				title="Book a Tattoo Appointment – Hurts So Good Tattoo Studio"
-				description="Secure your tattoo session with one of our artists in Denton, TX. Choose your date, style, and send in references today."
+				title="Book a Tattoo Appointment  | Hurts So Good Tattoo Studio - Denton & Austin, TX"
+				description="Secure your tattoo session with one of our artists. Choose your date, style, and send in references today."
 				url={pageUrl}
 			/>
 
