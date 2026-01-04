@@ -39,26 +39,6 @@ export const artists = [
     carousel: []
   },
   {
-    name: 'Jessica Roberts',
-    role: 'Resident Artist',
-    style: 'Black & Grey Realism',
-    img: '/artists/jess.jpeg',
-    ig: 'https://instagram.com/taboo.tattoos_/',
-    bio: 'Jessica creates striking black and grey realism pieces with smooth shading and lifelike detail. Her work captures emotion and depth, whether it is portraits, nature scenes, or custom concepts.',
-    carousel: []
-  },
-
-  // Apprentices
-  {
-    name: 'Sophia Lohden',
-    role: 'Apprentice',
-    style: 'Geometric / Dotwork',
-    img: '/artists/sofia.jpg',
-    ig: 'https://instagram.com/tats_by_sofa/',
-    bio: 'Sophia studies geometric layout and dotwork shading. Precise mandalas, symmetry, and patient stippling that create calm, meditative patterns tailored to the body.',
-    carousel: []
-  },
-  {
     name: 'America Perez',
     role: 'Apprentice',
     style: 'Floral / Linework',
