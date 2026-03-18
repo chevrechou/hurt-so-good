@@ -20,40 +20,4 @@ export const artists = [
     bio: 'Mason blends graphic blackwork with traditional color. Expect bold line weight, clear silhouettes, and balanced compositions that read strong from across the room.',
     carousel: []
   },
-  {
-    name: 'Dylan Baltazar',
-    role: 'Resident Artist',
-    style: 'Script / Minimal',
-    img: '/artists/dylan.jpg',
-    ig: 'https://instagram.com/bydylanbaltazar',
-    bio: 'Dylan specializes in script and minimal work. Clean micro details, delicate florals, and thoughtful negative space designed to heal crisp and photograph beautifully.',
-    carousel: []
-  },
-  {
-    name: 'Jonah Chisholm',
-    role: 'Resident Artist',
-    style: 'Calligraphy/script lettering, and ignorant.',
-    img: '/artists/jonah.jpg',
-    ig: 'https://instagram.com/joofnah/',
-    bio: 'Lettering specialist that also enjoys the occasional silly tattoo. Currently apprenticing but working hard every day to get on the machine. Front desk associate that enjoys art, apprenticing, and the entirety of the tattoo culture.',
-    carousel: []
-  },
-  {
-    name: 'America Perez',
-    role: 'Apprentice',
-    style: 'Floral / Linework',
-    img: '/artists/america_2.jpg',
-    ig: 'https://instagram.com/emilytattoos',
-    bio: 'America focuses on floral and linework. Graceful stems, fine petal detail, and custom bouquets placed to flow with natural anatomy.',
-    carousel: []
-  },
-  {
-    name: 'Mik Barnett',
-    role: 'Apprentice',
-    style: 'Script / Chicano',
-    img: 'https://placehold.co/400x400',
-    ig: 'https://instagram.com/wildeyedboi',
-    bio: 'Mik is building a portfolio of script and Chicano inspired lettering. Elegant calligraphy, black and grey flourishes, and meaningful dedication pieces with strong readability.',
-    carousel: []
-  }
 ];
