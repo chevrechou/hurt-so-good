@@ -36,62 +36,16 @@ export const metadata = {
       'Custom tattoos across Texas with walk-ins welcome. Denton and Austin locations.',
     images: ['/logo.jpg'],
   },
-  robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
+  robots: { index: false, follow: false, googleBot: { index: false, follow: false } },
   icons: { icon: '/favicon.ico' },
 };
 
 export const viewport = { width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }) {
-  const orgJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'Hurts So Good Tattoo Studio',
-    url: 'https://hurtssogoodtattoos.com',
-    logo: 'https://hurtssogoodtattoos.com/logo.jpg',
-    image: 'https://hurtssogoodtattoos.com/logo.jpg',
-    sameAs: [
-      'https://www.instagram.com/hurtssogoodtattoos',
-      'https://maps.app.goo.gl/MT8n6U23sYCp3c2K9',
-    ],
-    department: [
-      {
-        '@type': 'TattooParlor',
-        name: 'Hurts So Good Tattoo Studio - Denton',
-        telephone: '+1-940-243-7336',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: '135 E Hickory St',
-          addressLocality: 'Denton',
-          addressRegion: 'TX',
-          postalCode: '76201',
-          addressCountry: 'US',
-        },
-      },
-      {
-        '@type': 'TattooParlor',
-        name: 'Hurts So Good Tattoo Studio - Austin',
-        telephone: '+1-951-507-9998',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: '4612 Burnet Rd',
-          addressLocality: 'Austin',
-          addressRegion: 'TX',
-          postalCode: '78756',
-          addressCountry: 'US',
-        },
-      },
-    ],
-  };
-
   return (
     <html lang="en">
-      <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
-        />
-      </head>
+      <head></head>
       <body className={inter.className}>
         <Header />
         <main className="container">{children}</main>

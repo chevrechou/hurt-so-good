@@ -5,8 +5,8 @@ export default function SeoHead({ title, description, url, image = '/logo.jpg' }
   return (
     <Head>
       <title>{title}</title>
-      <meta name="robots" content="index, follow" />
-      <meta name="googlebot" content="index, follow" />
+      <meta name="robots" content="noindex, nofollow" />
+      <meta name="googlebot" content="noindex, nofollow" />
       <meta name="description" content={description} />
 
       {/* Open Graph */}

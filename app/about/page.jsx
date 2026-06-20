@@ -1,111 +1,11 @@
 'use client';
 
-import Script from 'next/script';
 import '../../styles/about.css';
 import { motion } from 'framer-motion';
-import SeoHead from '../../components/SeoHead';
-import BreadcrumbsLd from '../../components/BreadcrumbsLd';
 
 export default function About() {
-	const site = 'https://hurtssogoodtattoos.com';
-	const pageUrl = `${site}/about`;
-	const ogImage = `${site}/logo.jpg`;
-
 	return (
 		<>
-			<SeoHead
-				title="About Our Artists | Hurts So Good Tattoo Studio - Denton & Austin, TX"
-				description="Hurts So Good Tattoo Studio is a top-rated Texas tattoo shop with locations in Denton and Austin. We specialize in custom tattoos, color realism, black & grey, fine line, and traditional designs. Friendly artists, clean work, and a comfortable experience from idea to aftercare."
-				url={pageUrl}
-				image={ogImage}
-			/>
-
-			{/* AboutPage + Organization with two locations */}
-			<Script
-				id="ld-about"
-				type="application/ld+json"
-				dangerouslySetInnerHTML={{
-					__html: JSON.stringify({
-						"@context": "https://schema.org",
-						"@type": "AboutPage",
-						name: "About Our Artists",
-						url: pageUrl,
-						mainEntity: {
-							"@type": "Organization",
-							name: "Hurts So Good Tattoo Studio",
-							url: site,
-							image: ogImage,
-							logo: ogImage,
-							sameAs: [
-								"https://www.instagram.com/hurtssogoodtattoos",
-								"https://maps.app.goo.gl/MT8n6U23sYCp3c2K9"
-							],
-							department: [
-								{
-									"@type": "TattooParlor",
-									name: "Hurts So Good Tattoo Studio - Denton",
-									telephone: "+1-940-243-7336",
-									priceRange: "$$",
-									address: {
-										"@type": "PostalAddress",
-										streetAddress: "135 E Hickory St",
-										addressLocality: "Denton",
-										addressRegion: "TX",
-										postalCode: "76201",
-										addressCountry: "US"
-									},
-									geo: { "@type": "GeoCoordinates", latitude: 33.21532, longitude: -97.13203 },
-									openingHoursSpecification: [
-										{
-											"@type": "OpeningHoursSpecification",
-											dayOfWeek: [
-												"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
-											],
-											opens: "12:00",
-											closes: "02:00"
-										}
-									],
-									hasMap: "https://maps.app.goo.gl/MT8n6U23sYCp3c2K9"
-								},
-								{
-									"@type": "TattooParlor",
-									name: "Hurts So Good Tattoo Studio - Austin",
-									telephone: "+1-951-507-9998",
-									priceRange: "$$",
-									address: {
-										"@type": "PostalAddress",
-										streetAddress: "4612 Burnet Rd",
-										addressLocality: "Austin",
-										addressRegion: "TX",
-										postalCode: "78756",
-										addressCountry: "US"
-									},
-									geo: { "@type": "GeoCoordinates", latitude: 30.3223, longitude: -97.7391 },
-									openingHoursSpecification: [
-										{
-											"@type": "OpeningHoursSpecification",
-											dayOfWeek: [
-												"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
-											],
-											opens: "12:00",
-											closes: "00:00"
-										}
-									],
-									hasMap: "https://maps.app.goo.gl/" // add your Austin maps link
-								}
-							]
-						}
-					})
-				}}
-			/>
-
-			<BreadcrumbsLd
-				items={[
-					{ name: 'Home', url: site },
-					{ name: 'About', url: `${site}/about` },
-				]}
-			/>
-
 			<section className="about-section">
 				<motion.div
 					className="about-header"

@@ -3,31 +3,14 @@
 import { useRef } from 'react';
 import { motion } from 'framer-motion';
 import '../../styles/booking.css';
-import SeoHead from '../../components/SeoHead';
-import BreadcrumbsLd from '../../components/BreadcrumbsLd';
 import dynamic from 'next/dynamic';
 
 export default function Booking() {
 	const videoRef = useRef(null);
-	const site = 'https://hurtssogoodtattoos.com';
-	const pageUrl = `${site}/booking`;
 	const InstagramEmbed = dynamic(() => import('../../components/InstagramEmbed'), { ssr: false });
 
 	return (
 		<>
-			<SeoHead
-				title="Book a Tattoo Appointment  | Hurts So Good Tattoo Studio - Denton & Austin, TX"
-				description="Secure your tattoo session with one of our artists. Choose your date, style, and send in references today."
-				url={pageUrl}
-			/>
-
-			{/* Breadcrumbs JSON-LD */}
-			<BreadcrumbsLd
-				items={[
-					{ name: 'Home', item: site },
-					{ name: 'Booking', item: pageUrl },
-				]}
-			/>
 
 			<div className="booking-page">
 				<section className="contact-section">

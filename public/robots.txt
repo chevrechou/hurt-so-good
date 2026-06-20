@@ -1,3 +1,2 @@
 User-agent: *
-Allow: /
-Sitemap: https://hurt-so-good.vercel.app/sitemap.xml
+Disallow: /
